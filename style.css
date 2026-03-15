@@ -1,0 +1,29 @@
+
+
+p{
+color:#555;
+line-height:1.6;
+}
+
+
+.intro{
+font-style: italic;
+}
+
+
+.highlight{
+background-color:#8aa5be;
+padding:8px;
+}
+
+
+#header{
+color:#2c3e50;
+font-size:32px;
+}
+
+
+.box{
+border:1px solid #13131e;
+padding:16px;
+}
